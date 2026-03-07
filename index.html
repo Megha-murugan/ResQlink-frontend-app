@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResQLink - Disaster Alert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dashboard -->
+    <header>
+        <h1>🌍 ResQLink - Disaster Alert</h1>
+    </header>
+
+    <div class="container">
+        <div class="alert-box">
+            <h2>🚨 Live Disaster Alerts</h2>
+            <p class="blinking-text">⚠️ No active alerts. Stay prepared!</p>
+        </div>
+
+        <div class="guidelines">
+            <h2>🛑 Safety Guidelines</h2>
+            <ul>
+                <li><strong>Earthquake:</strong> Drop, Cover, and Hold On.</li><br>
+                <li><strong>Flood:</strong> Move to higher ground. Avoid floodwaters.</li><br>
+                <li><strong>Wildfire:</strong> Evacuate if necessary. Close windows.</li><br>
+                <li><strong>Hurricane:</strong> Secure objects. Follow evacuation orders.</li><br>
+            </ul>
+        </div>
+
+        <div class="contacts">
+            <h2>📞 Emergency Numbers</h2>
+            <ul>
+                <li>🔥 Fire: <a href="tel:911">911</a></li>
+                <li>🚑 Ambulance: <a href="tel:112">112</a></li>
+                <li>🚔 Police: <a href="tel:100">100</a></li>
+            </ul>
+        </div>
+
+        <!-- AI Assistant -->
+        <div class="ai-container">
+            <h2>🧠 AI Assistant</h2>
+            <div class="chat-box">
+                <input type="text" id="userQuery" placeholder="Ask me about disasters..." onkeypress="if(event.key === 'Enter') getAIResponse()">
+                <button onclick="getAIResponse()">Send</button>
+                <button id="voice-btn">🎤</button>
+            </div>
+            <p id="aiResponse"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
