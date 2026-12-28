@@ -46,4 +46,4 @@ and safe during disasters.
 Technology should not only solve technical problems, it should also protect lives and communities.
 
 Developed by me for a technical exhibition project
-### link : 
+### link : https://megha-murugan.github.io/ResQlink-frontend-app/
